@@ -1,9 +1,17 @@
+
+ 
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
-  
-  <!-- <
-  Social Media</title> Analytics 4 -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Grafica & Social Media - Portfolio</title>
+
+  <meta name="description" content="Grafiche pubblicitarie, contenuti social e video promozionali per attività commerciali.">
+
+  <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-0CTE9SHYSJ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -11,7 +19,6 @@
     gtag('js', new Date());
     gtag('config', 'G-0CTE9SHYSJ');
   </script>
-
 
   <style>
     * {
@@ -50,6 +57,10 @@
       font-size: 14px;
     }
 
+    nav a:hover {
+      color: #e8dcc8;
+    }
+
     .hero {
       text-align: center;
       padding: 75px 20px;
@@ -75,6 +86,10 @@
       border-radius: 25px;
       text-decoration: none;
       font-weight: bold;
+    }
+
+    .button:hover {
+      background: #49372c;
     }
 
     section {
@@ -113,6 +128,46 @@
       background: #e8dcc8;
     }
 
+    .portfolio-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      max-width: 1000px;
+      margin: 30px auto 0;
+    }
+
+    .portfolio-item {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      width: 300px;
+      box-shadow: 0 3px 12px #00000012;
+    }
+
+    .portfolio-item h3 {
+      color: #a45e3c;
+      margin-bottom: 12px;
+    }
+
+    .portfolio-item p {
+      margin-bottom: 20px;
+    }
+
+    .portfolio-link {
+      display: inline-block;
+      background: #a45e3c;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .portfolio-link:hover {
+      background: #49372c;
+    }
+
     .contact p {
       margin-bottom: 20px;
     }
@@ -126,6 +181,10 @@
     }
 
     @media (max-width: 600px) {
+      .hero {
+        padding: 55px 20px;
+      }
+
       .hero h2 {
         font-size: 27px;
       }
@@ -134,14 +193,21 @@
         display: inline-block;
         margin: 5px;
       }
+
+      .portfolio-item {
+        width: 100%;
+        max-width: 350px;
+      }
     }
   </style>
+
 </head>
 
 <body>
 
   <header>
     <h1>GRAFICA & SOCIAL MEDIA</h1>
+
     <nav>
       <a href="#home">Home</a>
       <a href="#servizi">Servizi</a>
@@ -151,57 +217,114 @@
   </header>
 
   <main>
+
+    <!-- HOME -->
     <div class="hero" id="home">
+
       <h2>Creatività che dà visibilità alla tua attività</h2>
+
       <p>
         Realizzo grafiche pubblicitarie, contenuti per i social
         e video promozionali per negozi, bar, pizzerie e attività commerciali.
       </p>
-      <a href="#portfolio" class="button">SCOPRI I MIEI LAVORI</a>
+
+      <a href="#portfolio" class="button">
+        SCOPRI I MIEI LAVORI
+      </a>
+
     </div>
 
+    <!-- SERVIZI -->
     <section id="servizi">
+
       <h2>I miei servizi</h2>
 
       <div class="services">
+
         <div class="service">
           <h3>Grafica pubblicitaria</h3>
-          <p>Post, locandine, volantini e Stories per promuovere prodotti e attività.</p>
+          <p>
+            Post, locandine, volantini e Stories
+            per promuovere prodotti e attività.
+          </p>
         </div>
 
         <div class="service">
           <h3>Video e Reel</h3>
-          <p>Video promozionali per presentare offerte, prodotti e servizi.</p>
+          <p>
+            Video promozionali per presentare
+            offerte, prodotti e servizi.
+          </p>
         </div>
 
         <div class="service">
           <h3>Social Media</h3>
-          <p>Ideazione di contenuti e calendari editoriali per i social network.</p>
+          <p>
+            Ideazione di contenuti e calendari
+            editoriali per i social network.
+          </p>
         </div>
+
       </div>
+
     </section>
 
-<h3>Reel – Nuova collezione</h3>
-    <p>
-      Video promozionale per presentare una nuova
-      collezione di abbigliamento.
-    </p>
-    <a href=""https://canva.link/invro3ipebe4692
-       target="_blank
-       rel="noopener noreferrer">
-      Guarda il Reel
-    </a>
-  </div>
-</section>
+    <!-- PORTFOLIO -->
+    <section class="portfolio" id="portfolio">
 
+      <h2>Il mio Portfolio</h2>
+
+      <p>
+        Scopri alcuni esempi dei miei progetti creativi
+        realizzati per attività commerciali.
+      </p>
+
+      <div class="portfolio-grid">
+
+        <div class="portfolio-item">
+
+          <h3>Reel – Nuova collezione</h3>
+
+          <p>
+            Video promozionale realizzato per presentare
+            una nuova collezione di abbigliamento.
+          </p>
+
+          <a
+            href="https://canva.link/invro3ipebe4692"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="portfolio-link">
+            Guarda il Reel
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTATTI -->
     <section class="contact" id="contatti">
+
       <h2>Contattami</h2>
-      <p>Hai un'attività e vuoi darle maggiore visibilità?</p>
-      <p>Scrivimi per informazioni e collaborazioni.</p>
-      <a class="button" href="orestedechiara89@gmail.com">
+
+      <p>
+        Hai un'attività e vuoi darle maggiore visibilità?
+      </p>
+
+      <p>
+        Scrivimi per informazioni e collaborazioni.
+      </p>
+
+      <a
+        class="button"
+        href="mailto:orestedechiara89@gmail.com">
         SCRIVIMI
       </a>
+
     </section>
+
   </main>
 
   <footer>
@@ -211,3 +334,6 @@
 
 </body>
 </html>
+
+
+            
