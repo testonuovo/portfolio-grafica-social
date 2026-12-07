@@ -1,20 +1,17 @@
 
-
+    
 <!DOCTYPE html>
 <html lang="it">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Oreste | Grafica & Social Media</title>
 
-  <meta name="description" content="Sono Oreste e realizzo grafiche pubblicitarie, contenuti social e video promozionali per negozi, bar, pizzerie e attività commerciali.">
-
+  <meta name="description" content="Grafica pubblicitaria, video, Reel e gestione dei social media per dare visibilità alla tua attività.">
   <meta name="author" content="Oreste">
-  <meta name="theme-color" content="#49372c">
 
-  <!-- Google Analytics 4 -->
+  <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-0CTE9SHYSJ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -24,87 +21,57 @@
   </script>
 
   <style>
+    /* RESET */
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
+    /* STILE GENERALE */
     body {
       font-family: Arial, sans-serif;
-      background: #f5efe6;
+      background-color: #f5efe6;
       color: #49372c;
       line-height: 1.6;
     }
 
+    /* HEADER */
     header {
-      background: #49372c;
+      background-color: #49372c;
       color: white;
-      padding: 22px 15px;
       text-align: center;
+      padding: 25px 15px;
     }
 
     header h1 {
-      font-size: 25px;
-      letter-spacing: 1px;
+      font-size: 28px;
+      margin-bottom: 15px;
     }
 
-    nav {
-      margin-top: 15px;
+    /* MENU */
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
     }
 
     nav a {
       color: white;
       text-decoration: none;
-      margin: 8px;
-      font-size: 14px;
-      transition: color 0.3s;
+      font-weight: bold;
     }
 
     nav a:hover {
       color: #e8dcc8;
     }
 
-    .hero {
-      text-align: center;
-      padding: 75px 20px;
-      background: #e8dcc8;
-    }
-
-    .hero h2 {
-      font-size: 34px;
-      margin-bottom: 15px;
-    }
-
-    .hero p {
-      max-width: 650px;
-      margin: 0 auto 25px;
-      font-size: 17px;
-    }
-
-    .button {
-      display: inline-block;
-      background: #a45e3c;
-      color: white;
-      padding: 13px 25px;
-      border-radius: 25px;
-      text-decoration: none;
-      font-weight: bold;
-      transition: background 0.3s;
-    }
-
-    .button:hover {
-      background: #49372c;
-    }
-
+    /* SEZIONI */
     section {
       padding: 55px 20px;
       text-align: center;
-      scroll-margin-top: 20px;
     }
 
     section h2 {
@@ -112,143 +79,158 @@
       margin-bottom: 25px;
     }
 
+    /* HOME */
+    .hero {
+      background-color: #e8dcc8;
+      padding: 85px 20px;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    /* SERVIZI */
     .services {
       display: flex;
-      flex-wrap: wrap;
       justify-content: center;
-      gap: 20px;
-      max-width: 1000px;
+      flex-wrap: wrap;
+      gap: 25px;
+      max-width: 1100px;
       margin: auto;
     }
 
     .service {
-      background: white;
+      background-color: #e8dcc8;
       padding: 25px;
       border-radius: 12px;
-      width: 280px;
-      box-shadow: 0 3px 12px #00000012;
+      flex: 1 1 250px;
+      max-width: 330px;
     }
 
     .service h3 {
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       color: #a45e3c;
     }
 
+    /* CHI SONO */
     .about {
-      background: #f5efe6;
+      background-color: #e8dcc8;
     }
 
     .about p {
-      max-width: 700px;
-      margin: 0 auto 18px;
+      max-width: 750px;
+      margin: auto;
       font-size: 17px;
     }
 
+    /* FOTO PROFILO */
+    .foto-profilo {
+      width: 180px !important;
+      height: 180px !important;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 50% !important;
+      display: block;
+      margin: 20px auto 30px;
+      border: 4px solid #a45e3c;
+    }
+
+    /* PORTFOLIO */
     .portfolio {
-      background: #e8dcc8;
+      background-color: #e8dcc8;
     }
 
-    .portfolio > p {
-      max-width: 650px;
-      margin: 0 auto;
-    }
-
-    .portfolio-grid {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 25px;
-      max-width: 1000px;
-      margin: 30px auto 0;
-    }
-
-    .portfolio-item {
-      background: white;
-      padding: 25px;
-      border-radius: 12px;
-      width: 100%;
-      max-width: 500px;
-      box-shadow: 0 3px 12px #00000012;
-    }
-
-    .portfolio-item h3 {
-      color: #a45e3c;
-      margin-bottom: 12px;
-    }
-
-    .portfolio-item p {
-      margin-bottom: 20px;
-    }
-
-    .portfolio-item iframe {
+    .portfolio iframe {
       display: block;
       width: 100%;
+      max-width: 650px;
       aspect-ratio: 16 / 9;
       height: auto;
-      border: 0;
-      border-radius: 10px;
+      margin: 20px auto;
+      border: none;
+      border-radius: 12px;
     }
 
-    .contact p {
-      margin-bottom: 20px;
+    /* CONTATTI */
+    .contact a.button {
+      display: inline-block;
+      background-color: #a45e3c;
+      color: white;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 6px;
+      font-weight: bold;
+      margin-top: 20px;
     }
 
+    .contact a.button:hover {
+      background-color: #49372c;
+    }
+
+    /* FOOTER */
     footer {
-      background: #49372c;
+      background-color: #49372c;
       color: white;
       text-align: center;
       padding: 20px;
       font-size: 14px;
     }
 
+    /* SMARTPHONE */
     @media (max-width: 600px) {
-      .hero {
-        padding: 55px 20px;
+      header h1 {
+        font-size: 22px;
       }
 
-      .hero h2 {
-        font-size: 27px;
+      nav ul {
+        gap: 12px;
       }
 
       nav a {
-        display: inline-block;
-        margin: 5px;
+        font-size: 14px;
       }
 
-      section h2 {
-        font-size: 25px;
+      section {
+        padding: 40px 15px;
       }
 
-      .portfolio-item {
-        width: 100%;
-        padding: 18px;
+      .hero h2 {
+        font-size: 28px;
       }
-    
-     .foto-profilo {
-    width: 180px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 50%;
-    display: block;
-    margin: 20px auto;
-    border: 4px solid #a45e3c;
-}
-}
+
+      .foto-profilo {
+        width: 160px !important;
+        height: 160px !important;
+      }
+
+      .service {
+        max-width: 100%;
+      }
+    }
   </style>
-
 </head>
 
 <body>
 
+  <!-- HEADER -->
   <header>
     <h1>ORESTE | GRAFICA & SOCIAL MEDIA</h1>
 
-    <nav aria-label="Navigazione principale">
-      <a href="#home">Home</a>
-      <a href="#servizi">Servizi</a>
-      <a href="#chi-sono">Chi sono</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#contatti">Contatti</a>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#servizi">Servizi</a></li>
+        <li><a href="#chi-sono">Chi sono</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contatti">Contatti</a></li>
+      </ul>
     </nav>
   </header>
 
@@ -256,18 +238,12 @@
 
     <!-- HOME -->
     <section class="hero" id="home">
-
       <h2>Creatività che dà visibilità alla tua attività</h2>
 
       <p>
-        Realizzo grafiche pubblicitarie, contenuti per i social
-        e video promozionali per negozi, bar, pizzerie e attività commerciali.
+        Grafica pubblicitaria, video e contenuti social
+        per aiutare la tua attività a farsi conoscere.
       </p>
-
-      <a href="#portfolio" class="button">
-        SCOPRI I MIEI LAVORI
-      </a>
-
     </section>
 
     <!-- SERVIZI -->
@@ -288,42 +264,40 @@
         <div class="service">
           <h3>Video e Reel</h3>
           <p>
-            Video promozionali per presentare
-            offerte, prodotti e servizi.
+            Video creativi e Reel promozionali
+            per raccontare e valorizzare la tua attività.
           </p>
         </div>
 
         <div class="service">
           <h3>Social Media</h3>
           <p>
-            Ideazione di contenuti e calendari
-            editoriali per i social network.
+            Creazione di contenuti e supporto
+            per comunicare al meglio sui social.
           </p>
         </div>
 
       </div>
-
     </section>
 
     <!-- CHI SONO -->
     <section class="about" id="chi-sono">
 
       <h2>Chi sono</h2>
-<img src="immagini/oreste-foto.jpg" alt="Oreste - Grafica e Social Media" class="foto-profilo">
+
+      <img
+        src="immagini/oreste-foto.jpg"
+        alt="Oreste - Grafica e Social Media"
+        class="foto-profilo"
+      >
+
       <p>
         Mi chiamo Oreste e mi occupo di grafica pubblicitaria
-        e comunicazione sui social media.
-      </p>
-
-      <p>
-        Aiuto negozi, bar, pizzerie e attività commerciali
-        a valorizzare la propria immagine attraverso contenuti
-        creativi, grafiche e video promozionali.
-      </p>
-
-      <p>
-        Il mio obiettivo è dare visibilità alle attività
-        e aiutarle a comunicare al meglio con i propri clienti.
+        e comunicazione sui social media. Aiuto negozi, bar,
+        pizzerie e attività commerciali a valorizzare la propria
+        immagine attraverso contenuti creativi, grafiche e video
+        promozionali. Il mio obiettivo è dare visibilità alle
+        attività e aiutarle a comunicare al meglio con i propri clienti.
       </p>
 
     </section>
@@ -334,33 +308,16 @@
       <h2>Il mio Portfolio</h2>
 
       <p>
-        Scopri alcuni esempi dei miei progetti creativi
-        realizzati per attività commerciali.
+        Alcuni esempi dei miei progetti creativi.
       </p>
 
-      <div class="portfolio-grid">
-
-        <div class="portfolio-item">
-
-          <h3>Reel promozionale – Pizzeria</h3>
-
-          <p>
-            Video promozionale realizzato per valorizzare
-            le pizze, gli ingredienti e le specialità della pizzeria.
-          </p>
-
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/0UUM2qdKPu8"
-            title="Reel promozionale pizzeria"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-
-        </div>
-
-      </div>
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/0UUM2qdKPu8"
+        title="Video promozionale pizzeria"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
 
     </section>
 
@@ -387,6 +344,7 @@
 
   </main>
 
+  <!-- FOOTER -->
   <footer>
     <p>© 2026 Portfolio Grafica & Social Media</p>
     <p>Progetti dimostrativi e creativi</p>
@@ -394,12 +352,3 @@
 
 </body>
 </html>
-
-      
-    
-       
-
-      
-    
-
-            
