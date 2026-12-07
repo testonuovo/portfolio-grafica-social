@@ -2,13 +2,14 @@
     
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Oreste | Grafica & Social Media</title>
 
-  <meta name="description" content="Grafica pubblicitaria, video, Reel e gestione dei social media per dare visibilità alla tua attività.">
+  <meta name="description" content="Grafica pubblicitaria, video, Reel e contenuti social per dare visibilità alla tua attività.">
   <meta name="author" content="Oreste">
 
   <!-- Google Analytics -->
@@ -147,6 +148,30 @@
       background-color: #e8dcc8;
     }
 
+    .portfolio-intro {
+      margin-bottom: 30px;
+    }
+
+    /* PROGETTI */
+    .project {
+      background-color: #f5efe6;
+      max-width: 750px;
+      margin: 30px auto;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(73, 55, 44, 0.10);
+    }
+
+    .project h3 {
+      color: #a45e3c;
+      margin-bottom: 12px;
+    }
+
+    .project p {
+      margin-bottom: 20px;
+    }
+
+    /* VIDEO YOUTUBE */
     .portfolio iframe {
       display: block;
       width: 100%;
@@ -158,8 +183,8 @@
       border-radius: 12px;
     }
 
-    /* CONTATTI */
-    .contact a.button {
+    /* PULSANTI */
+    .button {
       display: inline-block;
       background-color: #a45e3c;
       color: white;
@@ -167,11 +192,16 @@
       padding: 12px 28px;
       border-radius: 6px;
       font-weight: bold;
-      margin-top: 20px;
+      transition: background-color 0.3s;
     }
 
-    .contact a.button:hover {
+    .button:hover {
       background-color: #49372c;
+    }
+
+    /* CONTATTI */
+    .contact a {
+      margin-top: 20px;
     }
 
     /* FOOTER */
@@ -213,14 +243,20 @@
       .service {
         max-width: 100%;
       }
+
+      .project {
+        padding: 20px 15px;
+      }
     }
   </style>
+
 </head>
 
 <body>
 
   <!-- HEADER -->
   <header>
+
     <h1>ORESTE | GRAFICA & SOCIAL MEDIA</h1>
 
     <nav>
@@ -232,18 +268,21 @@
         <li><a href="#contatti">Contatti</a></li>
       </ul>
     </nav>
+
   </header>
 
   <main>
 
     <!-- HOME -->
     <section class="hero" id="home">
+
       <h2>Creatività che dà visibilità alla tua attività</h2>
 
       <p>
         Grafica pubblicitaria, video e contenuti social
         per aiutare la tua attività a farsi conoscere.
       </p>
+
     </section>
 
     <!-- SERVIZI -->
@@ -278,6 +317,7 @@
         </div>
 
       </div>
+
     </section>
 
     <!-- CHI SONO -->
@@ -307,36 +347,54 @@
 
       <h2>Il mio Portfolio</h2>
 
-      <p>
+      <p class="portfolio-intro">
         Alcuni esempi dei miei progetti creativi.
       </p>
 
-      <iframe
-        src="https://www.youtube-nocookie.com/embed/0UUM2qdKPu8"
-        title="Video promozionale pizzeria"
-        loading="lazy"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-      </iframe>
+      <!-- PRIMO PROGETTO: VIDEO YOUTUBE -->
+      <div class="project">
+
+        <h3>Video promozionale per pizzeria</h3>
+
+        <p>
+          Progetto dimostrativo realizzato per il mio portfolio
+          di Grafica & Social Media.
+        </p>
+
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/0UUM2qdKPu8"
+          title="Video promozionale pizzeria"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+
+      </div>
+
+      <!-- SECONDO PROGETTO: VIDEO CANVA -->
+      <div class="project">
+
+        <h3>Video promozionale per pizzeria</h3>
+
+        <p>
+          Progetto dimostrativo realizzato per mostrare
+          le mie capacità nella creazione di video promozionali
+          e contenuti per i social media.
+        </p>
+
+        <a
+          href="https://canva.link/0xkngod8vdi0hm9"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="button">
+          GUARDA IL VIDEO
+        </a>
+
+      </div>
 
     </section>
 
-    <<div class="project">
-  <h3>Video promozionale per pizzeria</h3>
-
-  <p>
-    Progetto dimostrativo realizzato per il mio portfolio
-    di Grafica & Social Media.
-  </p>
-
-  <a
-    href="https://canva.link/0xkngod8vdi0hm9"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="button">
-    GUARDA IL VIDEO
-  </a>
-</div>-- CONTATTI -->
+    <!-- CONTATTI -->
     <section class="contact" id="contatti">
 
       <h2>Contattami</h2>
@@ -361,9 +419,13 @@
 
   <!-- FOOTER -->
   <footer>
+
     <p>© 2026 Portfolio Grafica & Social Media</p>
     <p>Progetti dimostrativi e creativi</p>
+
   </footer>
 
 </body>
 </html>
+     
+      
